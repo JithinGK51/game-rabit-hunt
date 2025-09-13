@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 24
+  productGUID: 12345678901234567890123456789012
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 22
+  AndroidTargetSdkVersion: 33
+  AndroidTargetArchitectures: 1
+  iOSBundleVersion: 1.0
+  iOSTargetDevice: 1
+  iOSTargetOSVersionString: 13.0
+  iOSRequiresFullScreen: 1
+  standaloneOSXIntel: 1
+  standaloneOSXIntel64: 1
+  standaloneWindows: 1
+  standaloneWindows64: 1
+  standaloneLinux: 1
+  standaloneLinux64: 1
+  standaloneLinuxUniversal: 1
+  companyName: Rabbit Hunter Games
+  productName: Rabbit Hunter 3D
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: Rabbit Hunter Games
+  productName: Rabbit Hunter 3D
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
